@@ -105,7 +105,7 @@
         "redux-thunk": "^2.4.0",
         "relay-runtime": "^15.0.0",
         "styled-jsx": "^5.1.2",
-        "tar": "^7.4.3",
+        "tar": "^8.1.6",
         "universal-cookie": "^7.1.4",
         "uuid": "^9.0.1",
         "xstate": "^5.13.0"
